@@ -15,3 +15,4 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Here is a short demo of it: https://share.vidyard.com/watch/dMi5TsdwtNdPdW9iBSgYgV
