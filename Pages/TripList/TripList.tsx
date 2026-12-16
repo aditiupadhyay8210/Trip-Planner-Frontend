@@ -90,7 +90,7 @@ const TripList = () => {
         </Link>
       </div>
       <section className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-4 gap-4 mx-[80px]">
-        {trips.length ? trips.map((trip, index) => {
+        {trips?.length ? trips.map((trip, index) => {
           if (index === trips.length - 1) {
             return (
               <div ref={lastTripRef}
@@ -124,7 +124,7 @@ const TripList = () => {
             <TripCardSkeleton key={i} />
           ))}
       </section>
-      {!isLoading && !trips.length && !error ? <NoTripFound /> : null}
+      {!isLoading && !trips?.length && !error ? <NoTripFound /> : null}
       {error && <p className="text-red-500 text-center mt-5">{error}</p>}
     </main>
   );
